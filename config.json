@@ -1,0 +1,5 @@
+{
+  "SOURCE_FILE": "C:/Users/Admin/OneDrive/Desktop/ETL automation practise/employees.csv",
+  "SCHEMA_FILE": "C:/Users/Admin/OneDrive/Desktop/ETL automation practise/source_data/schema.csv",
+  "LOG_FILE": "C:/Users/Admin/OneDrive/Desktop/ETL automation practise/validation.log"
+}
